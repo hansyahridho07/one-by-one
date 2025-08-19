@@ -12,4 +12,4 @@
 - ### JPA Repository
 
 ## ERD
-<img src="https://i.ibb.co.com/Zpfkp7XH/Screenshot-2025-08-19-133748.png" alt="Screenshot-2025-08-19-133748" border="0">
+<img src="https://i.postimg.cc/QdhvMJTW/Screenshot-2025-08-19-133748.png" alt="Screenshot-2025-08-19-133748" border="0">
